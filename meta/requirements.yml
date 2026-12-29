@@ -1,5 +1,12 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 3.2.0
 - name: andrewrothstein.unarchivedeps
-  version: 3.2.0
+  src: https://github.com/andrewrothstein/ansible-unarchivedeps.git
+  scm: git
+  version: 38cb51481ddd9e2b35c626f1cf55b032e8ac995e
+# 2.2.5
 - name: andrewrothstein.temurin
-  version: 2.2.0
+  src: https://github.com/andrewrothstein/ansible-temurin.git
+  scm: git
+  version: a2ba1dc70ab80c82cfdc1bbcf9e684ab080a3e9e
